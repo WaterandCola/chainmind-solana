@@ -1,0 +1,14 @@
+{
+  "name": "chainmind",
+  "version": "0.1.0",
+  "description": "AI-Powered Cross-Chain Intent Solver on Solana",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "demo": "node src/demo.mjs"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0"
+  }
+}
